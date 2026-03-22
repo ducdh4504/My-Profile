@@ -1,0 +1,12 @@
+Placeholder Profile Image
+
+This directory should contain your profile.png image file.
+
+To use your own profile image:
+1. Add your profile image file as: profile.png
+2. Update src/components/Hero.jsx line 3 to use:
+   import profileImg from '../assets/images/profile.png'
+3. Remove the data URL constant
+
+The current setup uses a data URL placeholder that works immediately.
+
